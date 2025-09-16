@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ASSRATE PRO+</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>ASSRATE.AI</h1>
+    <p class="tagline">Upload your booty. Get the legendary rate.</p>
+    <div id="dropZone" class="drop-zone">
+      <p id="loadingText">Drag & Drop your booty here<br>or click to upload</p>
+      <input type="file" id="imageInput" accept="image/*" />
+    </div>
+    <div id="result" class="hidden">
+      <img id="uploadedImage" />
+      <h2 id="ratingText" class="animated-text"></h2>
+      <button onclick="downloadMeme()">Download Meme Image</button>
+    </div>
+    <div class="buttons">
+      <button onclick="rateAss()">Rate</button>
+      <button onclick="shareTwitter()">Share on Twitter</button>
+      <a href="#" id="buyBtn" target="_blank">Buy $ASSRATE</a>
+    </div>
+    <h3>Top Rated Asses</h3>
+    <ul id="leaderboard">
+      <li>BootyQueen – 9.9</li>
+      <li>PeachMaster – 9.7</li>
+      <li>DumptruckDeluxe – 9.5</li>
+      <li>JuicyJane – 9.4</li>
+      <li>CheeksMcGee – 9.3</li>
+    </ul>
+  </div>
+  <audio id="ratingSound" src="ding.mp3" preload="auto"></audio>
+  <script src="html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
